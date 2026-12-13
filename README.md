@@ -1,65 +1,34 @@
 # MILLYSH
 
-MILLYSH is my personal operating system on the internet: part portfolio, part software laboratory, and part home for whatever I want to build next.
+MILLYSH is my personal operating system on the internet. I want a place to make coding fun again, explore how technology works, and build things I can live with for decades.
 
-It exists to make coding fun again. This repository gives me a place to learn unfamiliar technologies, experiment without needing a business case, and collect the projects that come out of that work.
+I can imagine keeping a journal for years, replacing the app I use to write in it, and still being able to read every entry. I could build a small display for my desk that shows one thing I care about, or give my family a place to collect stories. Some experiments might last a weekend. I want to keep the knowledge, the data I care about, and the freedom to build something different next time.
 
-The public site should become a living portfolio rather than a gallery I maintain by hand. As I add projects, they should naturally appear with their purpose, status, technology, and links. Behind that public surface, MILLYSH can grow into a private set of tools and workflows built specifically for me.
+## What belongs here
 
-## Principles
+The public side of MILLYSH could be a living portfolio. As I build things, I want people to discover what I made, why I made it, and what I learned without having to update a separate gallery by hand.
 
-- **Build for curiosity.** Learning and enjoyment are valid reasons to add something.
-- **Keep the center stable and the edges experimental.** The main site connects everything, while side projects can choose their own technologies and deployment schedules.
-- **Prefer working vertical slices.** Prove a small idea from interface to deployment before building a generalized platform around it.
-- **Extract patterns after they repeat.** Shared packages should represent knowledge earned from real projects, not abstractions invented in advance.
-- **Make public and private boundaries explicit.** A personal operating system can have a public portfolio without exposing its private controls or data.
-- **Let the portfolio emerge from the work.** Projects register with MILLYSH; the site presents them.
+The private side could grow into tools I use every day. I want to explore what becomes possible when I can connect information across parts of my life, decide what an AI assistant can do on my behalf, and bring software into my physical surroundings.
 
-## Architectural direction
+There's room here for software made for one other person, too. Making something for a friend is reason enough to build it. Sharing that gift should give them access to exactly what I intended to share.
 
-MILLYSH is a monorepo with a central home site, independently deployable projects, shared building blocks, and infrastructure expressed as code.
+These are possibilities. None of them has to come first.
 
-```text
-apps/
-  home/              # The public milly.sh experience
-  <project>/         # Independently deployable experiments
+## Six principles
 
-packages/
-  ui/                # Shared components
-  design-tokens/     # Color, typography, spacing, and motion
-  project-registry/  # Metadata used to present projects
-  tooling/           # Shared development conventions
+- **Personal sovereignty.** I want to take my data with me when I change a tool, provider, or AI model. I can keep using services I like and still decide which parts of my digital life I want to own.
+- **Security and privacy.** Be explicit about who can see what and who can act on my behalf. A public experiment should never quietly gain access to my private life.
+- **Extensibility.** Let useful capabilities carry forward from one project to the next. Wait for real examples before deciding what deserves to be shared.
+- **Design craftsmanship.** Give everyday interactions as much care as the public site. A journal and a desk display can feel like they came from the same person while each suits its own purpose.
+- **Human authorship.** I want to direct the work, understand the consequential choices, and be able to change my mind. AI can write code and challenge my thinking while I remain responsible for the result.
+- **Continuous learning.** Curiosity is enough to justify an experiment. Sometimes the most valuable part of a project will be understanding how an ordinary thing works by building it myself.
 
-infra/               # Domains, deployments, and cloud resources
-```
+## How I'll judge progress
 
-This is a direction, not a requirement that every directory exist immediately. The repository should grow in response to working software.
+Did I make something I want to use or share? Can I explain something I couldn't explain before? Is an idea that used to feel out of reach now within my abilities? Do I want to come back tomorrow?
 
-Side projects should generally behave like independent buildings on the same property. They can live on their own subdomains, deploy separately, and use different technologies without forcing the main site to change with them.
+## What's open
 
-## Technology playground
+The first project, the boundaries between projects, and the technical architecture are all undecided. That includes whether I need shared infrastructure at all. I'll make those choices as concrete needs and learning goals emerge.
 
-The current technologies under consideration include:
-
-- **StyleX** for design tokens and the component library
-- **TanStack Start** for the main site
-- **SST** for infrastructure as code
-- **Cloudflare** for hosting and related infrastructure
-
-These choices are experiments, not the identity of the project. A tool stays when using it makes MILLYSH more capable, understandable, or enjoyable.
-
-## First milestone
-
-The first milestone is a walking skeleton: the smallest complete version that proves the major parts can work together.
-
-1. Create a real `milly.sh` homepage.
-2. Establish a small visual language with StyleX.
-3. Define one project in a project registry and render it on the homepage.
-4. Deploy the homepage to Cloudflare.
-5. Document what should be shared or automated before adding another project.
-
-The goal is not to design the final platform. The goal is to make one complete path work, learn from it, and let that experience shape the architecture.
-
-## Development
-
-This repository uses pnpm workspaces and Turborepo. Repository-specific commands and conventions live in [`AGENTS.md`](./AGENTS.md).
+[AGENTS.md](./AGENTS.md) describes how I want to work through those decisions with AI collaborators.
