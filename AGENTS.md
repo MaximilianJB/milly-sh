@@ -35,3 +35,17 @@ Distinguish a teaching question from a decision. My prediction about how somethi
 - Keep public, private, and deliberately shared information distinct. Check what an application, person, or agent actually needs before expanding access. Keep private details out of public documentation.
 - For a lasting decision, record the choice, its rationale, the strongest alternative, and what would warrant revisiting it alongside the relevant work. Keep the record proportionate. Never turn a brainstorm into an accepted decision.
 - Verify changes using the tools the repository actually provides. Report what you checked, what remains uncertain, and any assumptions you made.
+
+## Agent skills
+
+### Issue tracker
+
+Track specs and implementation work in Linear. See [Issue tracker](./docs/agents/issue-tracker.md).
+
+### Triage labels
+
+Use the five default triage labels in Linear. See [Triage labels](./docs/agents/triage-labels.md).
+
+### Domain docs
+
+Use a single glossary at the repo root and keep architecture decisions in `docs/adr/`. See [Domain docs](./docs/agents/domain.md).
